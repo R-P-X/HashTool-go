@@ -1,0 +1,7 @@
+*.exe
+*.exe~
+*.syso
+.idea/
+.vscode/
+*.iml
+vendor/
