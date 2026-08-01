@@ -21,8 +21,4 @@
 
 在支持 SHA-NI 硬件加速的平台上，计算速度可能接近同环境下 C 语言编写的命令行工具。在缺乏加速指令集的平台，则会自动回退到纯软件计算，仍能正常完成工作。
 
-## 下载
 
-前往 [Releases](https://github.com/R-P-X/HashTool/releases) 页面，下载 `HashTool_amd64.exe` 即可。
-
-## 界面预览![建议在项目根目录放置一张软件界面截图，命名为 `screenshot.png`，然后在下方使用 `![界面预览](C:\Users\Administrator\Pictures\Screenshots\屏幕截图%202026-08-01%20193001.png)
